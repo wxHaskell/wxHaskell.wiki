@@ -1,1 +1,1 @@
-Welcome to the wxHaskell wiki!
+#REDIRECT [https://www.haskell.org/haskellwiki/WxHaskell]
